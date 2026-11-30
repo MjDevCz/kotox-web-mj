@@ -43,9 +43,16 @@ It's the craftsman who makes the architectural decisions, chooses the right solu
 
 Craft doesn't happen in isolation. I stay close to the Android and mobile community — trading war stories, learning from other engineers, and sharing what I've learned on the conference stage — at mDevCamp, droidCon Berlin and droidCon Lisbon. Berlin and Lisbon are where I unpacked my [offline-first KMP work](/series/offline-first-kmp) — an event-sourced architecture built on one rule: the client witnesses, it never judges. The [talk recording and slides](/posts/offline-first-witness-not-judge) are on the blog. You'll find my talks on [Sessionize](https://sessionize.com/michal-jenicek/).
 
+I attend and speak at local meetups too, such as the [BrnKo Kotlin meetup](https://brnko.cz/meetup/1) in Brno. Smaller rooms make for more honest conversations about what actually works in production.
+
 <figure class="captioned">
 <img src="/assets/blog/about/mdevcamp2026.jpg" alt="MJ speaking at mDevCamp 2026" />
 <figcaption>Speaking at mDevCamp 2026</figcaption>
+</figure>
+
+<figure class="captioned">
+<img src="/assets/blog/about/brnko2026.jpg" alt="MJ presenting his offline-first KMP talk to the audience at the BrnKo Kotlin meetup in Brno" />
+<figcaption>Speaking at BrnKo 2026</figcaption>
 </figure>
 
 <figure class="captioned">
