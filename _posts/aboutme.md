@@ -77,5 +77,5 @@ Away from the keyboard, I practice **Aikido**, a Japanese martial art. It's a cr
 
 <figure class="captioned">
 <img src="/assets/blog/about/aikido-group.jpg" alt="Aikido group photo in white training uniforms, kneeling and standing in two rows on the dojo mats" />
-<figcaption>In our dojo, with my sensei (standing, far left) and our shihan (front row, center)</figcaption>
+<figcaption>In our dojo, with my sensei Miroslav Šmíd (standing, far left) and our shihan Michele Quaranta (front row, center)</figcaption>
 </figure>
