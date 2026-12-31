@@ -92,7 +92,7 @@ export async function getStaticProps({params}: Params) {
         'ogTitle',
         'coverImage',
     ])
-    const content = await markdownToHtml(post.content || '', { enrichImages: true })
+    const content = await markdownToHtml(post.content || '', { enrichImages: true, linkHeadings: true })
     const coverBlurDataURL = post.coverImage ? await getCoverBlurDataURL(post.coverImage as string) : null
     const seriesNav = getSeriesNav(params.slug)
 

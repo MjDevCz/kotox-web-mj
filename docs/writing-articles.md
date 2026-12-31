@@ -58,6 +58,7 @@ hideReadingTime: true
   [Part 11](/posts/offline-first-witness-not-judge#mint-the-id-and-make-it-travel)
   ```
   Renaming a heading changes its anchor, so search `_posts/` for the old one when you do.
+  On the site, each heading also links to itself: click it to get the section's URL.
 - **External link** (opens new tab automatically): use a full URL
   ```markdown
   [PowerSync](https://www.powersync.com)
