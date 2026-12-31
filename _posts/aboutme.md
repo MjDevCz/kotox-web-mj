@@ -70,3 +70,12 @@ I attend and speak at local meetups too, such as the [BrnKo Kotlin meetup](https
 </div>
 <figcaption>Between sessions in Berlin and Lisbon</figcaption>
 </figure>
+
+## On the mat
+
+Away from the keyboard, I practice **Aikido**, a Japanese martial art. It's a craft too: you train your muscles and your brain together, and there is always something left to refine.
+
+<figure class="captioned">
+<img src="/assets/blog/about/aikido-group.jpg" alt="Aikido group photo in white training uniforms, kneeling and standing in two rows on the dojo mats" />
+<figcaption>In our dojo, with my sensei (standing, far left) and our shihan (front row, center)</figcaption>
+</figure>

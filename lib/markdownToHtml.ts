@@ -95,6 +95,15 @@ function addHeadingIds(htmlString: string): string {
   })
 }
 
+// Make each heading link to its own section, so a reader can click it and copy
+// the URL. Headings that already contain a link stay as they are (no nested <a>).
+function linkHeadings(htmlString: string): string {
+  return htmlString.replace(/<h([23]) id="([^"]+)">([\s\S]*?)<\/h\1>/g, (heading, level, id, inner) => {
+    if (/<a\s/.test(inner)) return heading
+    return `<h${level} id="${id}"><a class="heading-link" href="#${id}">${inner}</a></h${level}>`
+  })
+}
+
 const IMG_TAG = /<img\s+([^>]*?)\s*\/?>/g
 
 function getAttr(attrs: string, name: string): string | null {
@@ -155,11 +164,15 @@ async function enrichLocalImages(htmlString: string): Promise<string> {
 
 type Options = {
   enrichImages?: boolean
+  linkHeadings?: boolean
 }
 
 export default async function markdownToHtml(markdown: string, options: Options = {}) {
   const result = await remark().use(html, { sanitize: false }).process(expandYouTubeShortcodes(markdown))
   let htmlString = addHeadingIds(styleTldr(openExternalLinksInNewTab(result.toString())))
+  if (options.linkHeadings) {
+    htmlString = linkHeadings(htmlString)
+  }
   htmlString = await highlightCodeBlocks(htmlString)
   if (options.enrichImages) {
     htmlString = await enrichLocalImages(htmlString)

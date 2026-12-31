@@ -33,6 +33,18 @@
     @apply underline text-black hover:text-blue-800 visited:text-black
 }
 
+/* Headings link to themselves (lib/markdownToHtml.ts): look like plain
+   headings until hovered or focused, then show a "#". */
+.markdown :global(.heading-link) {
+    @apply no-underline;
+}
+
+.markdown :global(.heading-link):hover::after,
+.markdown :global(.heading-link):focus-visible::after {
+    content: ' #';
+    @apply text-gray-400;
+}
+
 .markdown li {
     @apply ml-8 list-disc
 }
